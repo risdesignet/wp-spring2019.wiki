@@ -14,6 +14,16 @@
 #### CSS Foundations continued, Motion and Transformations, Layouts, and Images
 > __Review Project 1. Your Life, Discuss Paul Ford Reading, Lessons: 05. CSS, 06. CSS & Images, 07. Layouts,  08. Change and Motion__
 * HW
-  * Project 1. Complete your project 1 assignment if you still have work leftover
-  * Project 2. Artistic Translation.
+  * Project 1. Build your website and style it using HTML and CSS. We will do a quick review of your site progress on Friday, so be prepared to show your work.
   * Reading 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/) & Alexander R. Galloway, [Jodi's Infrastructure](http://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)
+  * Independent Learning 4. [CSS Essential Training 3](https://www.linkedin.com/learning/css-essential-training-3/) by Christina Truong
+  * Independent Learning 5. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head
+  * Independent Learning 7.  [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 1-3)
+
+
+## Week 3
+#### CSS Motion and Transformations, Advanced Layouts, and JavaScript Basics
+> __Review Project 1. Your Life, Discuss Vernacular Web and Jodi's Infrastructure readings, Lessons: 07. Layouts,  08. Change and Motion__
+* HW
+  * Project 1. Refine layout and structure of your site. Add animation and interaction as appropriate.
+  * Reading 3. Samuel Earle, [Capitalism vs. Privacy](https://www.jacobinmag.com/2017/04/google-facebook-informational-capitalism/) & Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/)
