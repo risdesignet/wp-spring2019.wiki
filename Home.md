@@ -23,9 +23,13 @@
   * Independent Learning 7.  [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 1-3)
 
 
-<!-- ## Week 3
+## Week 3
 #### CSS Motion and Transformations, Advanced Layouts, and JavaScript Basics
-> __Review Project 1. Your Life, Discuss Vernacular Web and Jodi's Infrastructure readings, Lessons: 07. Layouts,  08. Change and Motion__
+> __Review Project 2. Artistic Translation, Discuss Vernacular Web and Jodi's Infrastructure readings, Lessons: 07. Layouts,  08. Change and Motion__, 09. JavaScript Foundations
 * HW
-  * Project 1. Refine layout and structure of your site. Add animation and interaction as appropriate.
-  * Reading 3. Samuel Earle, [Capitalism vs. Privacy](https://www.jacobinmag.com/2017/04/google-facebook-informational-capitalism/) & Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/) -->
+  * Project 1. Refine layout and structure of your site. Add movement and animation to your site. Think how the gesture/movement can help create meaning.
+  * Reading 3. Samuel Earle, [Capitalism vs. Privacy](https://www.jacobinmag.com/2017/04/google-facebook-informational-capitalism/) & Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/)
+* Highly Recommended
+  * Independent Learning 5. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head
+  * Independent Learning 7.  [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 1-9)
+  * 10. [JQuery Essential Training](https://www.lynda.com/jQuery-tutorials/jQuery-Essential-Training/494389-2.html) by Joe Marini (Sections 1-5).
