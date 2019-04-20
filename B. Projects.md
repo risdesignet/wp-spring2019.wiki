@@ -1,62 +1,8 @@
 # Projects
 
-<!-- ## Project 4: Compilation
-* Compile all of your work into a single website. These should all be linked from an index.html file living at your repository root.
-* Be sure to organize your files into appropriate folders (avoid spaces and capitals)
-* Be consistent in your naming
-* Site should work for both large and small screens
-* Every Project and Exercise should be in their own respective folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. In addition, you should have an "About Me" section, and section with all of your reading responses which you posted on Slack. Below is a sample folder structure:
-
-```
-repository-name(root)
-├── index.html
-├── style.css
-├── script.js
-│
-├── projects
-│   ├── project1
-│   │    ├── project1.html
-│   │    ├── project1.css
-│   │    └── images
-│   │           ├── img1.jpg
-│   │           ├── img2.jpg
-│   │           └── img3.jpg
-│   ├──project2
-│   │    ├── project2.html
-│   │    └── project2.css
-│   .
-│   .
-│   .
-├── exercises
-│   ├── exercise1
-│   │    ├── ex1.html
-│   │
-│   ├── exercise2
-│   │    ├── ex2.html
-│   │    └── ex2.css
-│   .
-│   .
-│   .
-├── about
-│   ├── about.html
-│   ├── about.css
-│   .
-│   .
-├── reading_responses
-│   ├── responses.html
-│   ├── responses.css
-│   .
-│   .
-└── process
-    .
-    .
-    .
-```
-* Due **Friday March 15** -->
-
 
 ## Project 3: Invisible City
->Choose a city from the book Invisible Cities by Italo Calvino and represent it on the web. If you don't own the book, you can check it out at the library, or use this [pdf from the web] (https://monoskop.org/images/0/0e/Calvino_Italo_Invisible_Cities.pdf)
+>Choose a city from the book Invisible Cities by Italo Calvino and represent it on the web. If you don't own the book, you can check it out at the library, or use this [pdf from the web](https://monoskop.org/images/0/0e/Calvino_Italo_Invisible_Cities.pdf)
 * How do you recreate the experience of this city? How do you bring the viewer there? Your representation does not have to be a literal translation of how the city is described in the book.
 * If the web is a place, how do we design and construct the experience of that space? How do we inhabit and engage with this digital landscape?
 * How can you use visuals, motion, sound, colors, textures, text, or interactions to make the viewer feel like they are in your invisible city?
